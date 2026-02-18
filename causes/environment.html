@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meio Ambiente | Lions Clube de Tatuí</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="../theme/theme.css">
+    <link rel="stylesheet" href="causes.css">
+
+    <!-- JavaScript -->
+    <script src="../index.js" defer></script>
+    <script src="../theme/theme.js" defer></script>
+    <script src="causes.js" defer></script>
+    <script src="causes-actions.js" defer></script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../src/img/logo.png">
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html" class="logo-link">
+                    <img src="../src/img/logo.png" alt="Lions Clube Internacional" class="logo-img">
+                    <div class="logo-text">Lions Clube <span>de Tatuí</span></div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Início</a></li>
+
+                    <!-- Dropdown de Sobre Nós -->
+                    <li class="nav-item dropdown active">
+                        <a href="#" class="nav-link">
+                            Sobre Nós
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../about-us/who-we-are/who-we-are.html" class="dropdown-item">
+                                    <i class="fa fa-users"></i>Quem Somos?
+                                </a></li>
+                            <li><a href="../about-us/our-leaders/our-leaders.html" class="dropdown-item">
+                                    <i class="fas fa-crown"></i>Nossos Líderes
+                                </a></li>
+                            <li><a href="https://lionsclubetatui.blogspot.com/" class="dropdown-item" target="blank">
+                                    <i class="fa fa-file-text"></i>Nosso Blog
+                                </a></li>
+                            <li><a href="../about-us/about-lion-leo/about-lion.html" class="dropdown-item">
+                                    <i class="fas fa-paw"></i>O que é ser Leão?
+                                </a></li>
+                            <li><a href="../about-us/about-lion-leo/about-leo.html" class="dropdown-item">
+                                    <i class="fas fa-star"></i>O que é um Leo?
+                                </a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown da Causas -->
+                    <li class="nav-item dropdown">
+                        <a href="#causes" class="nav-link">
+                            Causas
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../causes/child-cancer.html" class="dropdown-item">
+                                    <i class="fas fa-child"></i>Câncer Infantil
+                                </a></li>
+                            <li><a href="../causes/diabetes.html" class="dropdown-item">
+                                    <i class="fas fa-heartbeat"></i>Diabetes
+                                </a></li>
+                            <li><a href="../causes/help-after-disasters.html" class="dropdown-item">
+                                    <i class="fas fa-home"></i>Socorro após catástrofes
+                                </a></li>
+                            <li><a href="../causes/environment.html" class="dropdown-item">
+                                    <i class="fas fa-leaf"></i>Meio Ambiente
+                                </a></li>
+                            <li><a href="../causes/humanitarian-efforts.html" class="dropdown-item">
+                                    <i class="fas fa-hands-helping"></i>Esforços Humanitários
+                                </a></li>
+                            <li><a href="../causes/hunger.html" class="dropdown-item">
+                                    <i class="fas fa-utensils"></i>Fome
+                                </a></li>
+                            <li><a href="../causes/vision.html" class="dropdown-item">
+                                    <i class="fas fa-eye"></i>Visão
+                                </a></li>
+                            <li><a href="../causes/youth.html" class="dropdown-item">
+                                    <i class="fas fa-users"></i>Juventude
+                                </a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a href="../index.html#mission" class="nav-link">Nossa Missão</a></li>
+                    <li class="nav-item"><a href="../index.html#atividades" class="nav-link">Eventos</a></li>
+                </ul>
+
+                <!-- Links sociais no header -->
+                <div class="nav-social-links">
+                    <a href="https://www.facebook.com/lionsclubedetatui.org.br" target="_blank" aria-label="Facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/lionsclubedetatui" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@lionsclubedetatui336" target="_blank" aria-label="YouTube"><i
+                            class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                        <span class="toggle-slider">
+                            <i class="fas fa-sun toggle-icon sun-icon"></i>
+                            <i class="fas fa-moon toggle-icon moon-icon"></i>
+                        </span>
+                    </button>
+
+                    <a href="../login/login.html" class="btn btn-small nav-involve-btn">
+                        <i class="fas fa-hands-helping"></i>
+                        Envolva-se
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="cause-page">
+
+        <!-- Banner da Causa -->
+        <section class="cause-hero"
+            style="--hero-image: url('https://www.trendsce.com.br/wp-content/uploads/2022/06/meio-ambiente-sara-cafe-trends-ce.jpg')">
+            <div class="container">
+                <h1 class="cause-title">Meio Ambiente</h1>
+                <p class="cause-subtitle">Cuidar hoje para preservar o amanhã. Alinhado à Causa Global Meio Ambiente do
+                    Lions Internacional, o Lions Clube de Tatuí desenvolve ações permanentes voltadas à conscientização
+                    ambiental, à promoção de práticas sustentáveis e ao fortalecimento da relação da comunidade com os
+                    espaços públicos e a natureza.</p>
+                <div class="hero-divider"></div>
+            </div>
+        </section>
+
+        <!-- Seção de Fatos -->
+        <section class="cause-facts">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Fatos sobre o Meio Ambiente</h2>
+                    <p class="section-subtitle">A preservação ambiental é essencial para o futuro do nosso planeta:</p>
+                </div>
+
+                <div class="facts-grid">
+                    <!-- Card 1 -->
+                    <div class="fact-card">
+                        <div class="fact-card-inner">
+                            <div class="fact-number">
+                                1 mi
+                            </div>
+                            <div class="fact-label">
+                                espécies em risco
+                            </div>
+                            <div class="fact-icon">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                            <div class="fact-description">
+                                Cerca de 1 milhão de espécies animais e vegetais estão ameaçadas de extinção em todo o
+                                mundo
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="fact-card">
+                        <div class="fact-card-inner">
+                            <div class="fact-number">
+                                8 mi
+                            </div>
+                            <div class="fact-label">
+                                toneladas de plástico
+                            </div>
+                            <div class="fact-icon">
+                                <i class="fas fa-trash"></i>
+                            </div>
+                            <div class="fact-description">
+                                Anualmente, 8 milhões de toneladas de plástico chegam aos oceanos, afetando a vida
+                                marinha
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="fact-card">
+                        <div class="fact-card-inner">
+                            <div class="fact-number">
+                                80%
+                            </div>
+                            <div class="fact-label">
+                                desmatamento evitável
+                            </div>
+                            <div class="fact-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="fact-description">
+                                Cerca de 80% do desmatamento mundial é causado pela agricultura, sendo grande parte
+                                evitável
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Áreas de Serviço -->
+        <section class="service-areas">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Áreas de Serviço</h2>
+                    <p class="section-subtitle">Envolva-se em uma dessas áreas e ajude a alcançar os Objetivos de
+                        Desenvolvimento Sustentável da ONU</p>
+                </div>
+
+                <div class="service-content">
+                    <div class="service-section">
+                        <div class="service-header">
+                            <i class="fas fa-recycle service-section-icon"></i>
+                            <h3>Reciclagem e Redução de Resíduos</h3>
+                        </div>
+                        <p>Promovemos campanhas de reciclagem, coleta seletiva e redução de resíduos sólidos.
+                            Organizamos pontos de coleta de materiais recicláveis e educamos a comunidade sobre a
+                            importância da economia circular e do consumo consciente.</p>
+                    </div>
+
+                    <div class="service-section">
+                        <div class="service-header">
+                            <i class="fas fa-tree service-section-icon"></i>
+                            <h3>Reflorestamento e Arborização</h3>
+                        </div>
+                        <p>Realizamos mutirões de plantio de árvores nativas, recuperação de áreas degradadas e
+                            arborização urbana. Nossas ações visam restaurar ecossistemas locais, melhorar a qualidade
+                            do ar e promover a biodiversidade regional.</p>
+                    </div>
+
+                    <div class="service-section">
+                        <div class="service-header">
+                            <i class="fas fa-graduation-cap service-section-icon"></i>
+                            <h3>Educação Ambiental</h3>
+                        </div>
+                        <p>Desenvolvemos programas educativos em escolas e comunidades, conscientizando sobre práticas
+                            sustentáveis, conservação de recursos naturais e importância da preservação ambiental para
+                            as futuras gerações.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nossa Ação -->
+        <section class="story-highlight" id="nossa-acao">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nossa Ação</h2>
+                    <p class="section-subtitle">Caminhada do Leão e Plantio de Árvores - Saúde, comunidade e meio
+                        ambiente</p>
+                </div>
+
+                <div class="activities-list">
+                    <!-- Atividade Principal -->
+                    <div class="activity-item">
+                        <div class="activity-image">
+                            <!-- Carrossel -->
+                            <div class="carousel"></div>
+
+                            <!-- Controles -->
+                            <button class="carousel-btn prev" aria-label="Imagem anterior">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn next" aria-label="Próxima imagem">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- Badge de data -->
+                        <div class="activity-date-badge">
+                            <span class="badge-day">Set</span>
+                            <span class="badge-month">2025</span>
+                        </div>
+                    </div>
+
+                    <!-- Conteúdo -->
+                    <div class="activity-content">
+                        <div class="activity-header">
+                            <h3>Caminhada do Leão e Plantio de Árvores - Integrando Saúde, Comunidade e Meio
+                                Ambiente</h3>
+                            <div class="activity-datetime">
+                                <i class="far fa-calendar-alt"></i>
+                                <span class="date-text">set. de 2025</span>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span class="location-text">Tatuí, São Paulo</span>
+                            </div>
+                        </div>
+
+                        <div class="activity-description">
+                            <p>Essas iniciativas buscam gerar impactos positivos que ultrapassem o presente,
+                                deixando um legado para as futuras gerações.</p>
+
+                            <p>Como exemplo desse trabalho, foi realizada uma atividade que integrou saúde,
+                                convivência comunitária e responsabilidade ambiental. A tradicional Caminhada do
+                                Leão reuniu diferentes públicos em um momento de integração e bem-estar, seguida do
+                                plantio de espécies nativas, contribuindo para a arborização urbana e para a
+                                valorização do meio ambiente.</p>
+
+                            <p>A ação também incorporou um momento de reflexão sobre a valorização da vida e o
+                                cuidado com o bem-estar emocional, reforçando a conexão entre ambiente saudável e
+                                qualidade de vida. Participantes de todas as idades se uniram para plantar mudas de
+                                árvores nativas, aprendendo sobre a importância da preservação ambiental enquanto
+                                fortaleciam os laços comunitários.</p>
+
+                            <p>Durante a caminhada, foram abordados temas como a importância da atividade física
+                                regular, a convivência harmoniosa com a natureza e a necessidade de práticas
+                                sustentáveis no dia a dia. O plantio das árvores simbolizou o compromisso coletivo
+                                com um futuro mais verde e saudável para a comunidade de Tatuí.</p>
+
+                            <p>Essa iniciativa representa apenas uma entre diversas atividades desenvolvidas ao
+                                longo do ano, reafirmando o compromisso do Lions Clube de Tatuí com a preservação
+                                ambiental, a conscientização coletiva e a construção de uma comunidade mais
+                                sustentável, equilibrada e humana.</p>
+                        </div>
+
+                        <!-- Botão Saber Mais -->
+                        <div class="activity-actions">
+                            <a href="https://lionsclubetatui.blogspot.com/2025/09/na-manha-de-hoje-o-lions-clube-de-tatui.html"
+                                target="_blank" class="btn-know-more">
+                                Ver todas as fotos desta ação
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outras Ações Relacionadas -->
+                <div class="related-actions">
+                    <h3 class="related-title">Outras Ações Realizadas</h3>
+                    <div class="related-grid">
+                        <div class="related-card">
+                            <div class="related-icon">
+                                <i class="fas fa-trash-restore"></i>
+                            </div>
+                            <h4>Mutirão de Limpeza</h4>
+                            <p>Limpeza de áreas públicas e campanha de conscientização sobre descarte adequado de
+                                resíduos e preservação de espaços comunitários.</p>
+                            <a href="#" class="related-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="related-card">
+                            <div class="related-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <h4>Horta Comunitária</h4>
+                            <p>Criação e manutenção de horta comunitária com cultivo de alimentos orgânicos e
+                                educação sobre agricultura sustentável.</p>
+                            <a href="#" class="related-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="related-card">
+                            <div class="related-icon">
+                                <i class="fas fa-recycle"></i>
+                            </div>
+                            <h4>Campanha de Reciclagem</h4>
+                            <p>Pontos de coleta seletiva e oficinas sobre reciclagem e reutilização de materiais
+                                para reduzir o impacto ambiental.</p>
+                            <a href="#" class="related-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Como Ajudar -->
+        <section class="how-help" id="como-ajudar">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Como Você Pode Ajudar</h2>
+                    <p class="section-subtitle">Junte-se a nós nesta causa tão importante. Cada contribuição faz a
+                        diferença!</p>
+                </div>
+
+                <div class="involved-options">
+                    <div class="option-card">
+                        <div class="option-icon">
+                            <i class="fas fa-donate"></i>
+                        </div>
+                        <h3>Faça uma Doação</h3>
+                        <p>Suas doações ajudam a financiar mudas de árvores nativas, materiais para reciclagem e
+                            programas de educação ambiental. Todo valor contribui para um futuro mais sustentável.</p>
+                        <div class="option-features">
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Mudas de árvores
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Materiais educativos
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Equipamentos de reciclagem
+                            </span>
+                        </div>
+                        <a href="#" class="btn btn-small">
+                            <i class="fas fa-heart"></i>
+                            Doar Agora
+                        </a>
+                    </div>
+
+                    <div class="option-card">
+                        <div class="option-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Torne-se Voluntário</h3>
+                        <p>Doe seu tempo e habilidades para nossos mutirões de plantio, campanhas de limpeza e
+                            atividades de educação ambiental. Voluntários são essenciais para o sucesso de nossos
+                            projetos.</p>
+                        <div class="option-features">
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Plantio de árvores
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Educação ambiental
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Organização de eventos
+                            </span>
+                        </div>
+                        <a href="#" class="btn btn-small">
+                            <i class="fas fa-user-plus"></i>
+                            Voluntariar-se
+                        </a>
+                    </div>
+
+                    <div class="option-card">
+                        <div class="option-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>Divulgue a Causa</h3>
+                        <p>Compartilhe informações sobre práticas sustentáveis e nossos projetos ambientais. A
+                            conscientização é fundamental para engajar mais pessoas na preservação do meio ambiente.</p>
+                        <div class="option-features">
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Compartilhe nas redes
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Organize palestras
+                            </span>
+                            <span class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                Distribua material
+                            </span>
+                        </div>
+                        <div class="share-button">
+                            <a href="#" class="btn btn-small share-main-btn">
+                                <i class="fas fa-share"></i>
+                                Compartilhar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="../src/img/logo.png" alt="Lions Clube Internacional" class="logo-img">
+                        <div class="logo-text">Lions Clube <span>Tatuí</span></div>
+                    </div>
+                    <p>Servindo a comunidade de Tatuí desde 1955. Fazemos parte do Lions Clubs International, a maior
+                        organização de clubes de serviço do mundo.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Lions Clube Tatuí. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sistema de Acessibilidade -->
+    <link rel="stylesheet" href="../accessibility/accessibility.css">
+    <script src="../accessibility/accessibility.js" defer></script>
+
+    <!-- Botão de Acessibilidade -->
+    <button id="accessibility-toggle" class="accessibility-toggle"
+        aria-label="Abrir painel de configurações de acessibilidade" aria-expanded="false"
+        aria-controls="accessibility-panel">
+        <i class="fas fa-universal-access" aria-hidden="true"></i>
+        <span class="sr-only">Acessibilidade</span>
+    </button>
+
+    <!-- Painel de Acessibilidade -->
+    <aside id="accessibility-panel" class="accessibility-panel" aria-label="Painel de Configurações de Acessibilidade"
+        aria-hidden="true" role="dialog">
+
+        <div class="panel-header">
+            <div class="panel-title">
+                <i class="fas fa-universal-access" aria-hidden="true"></i>
+                <h2>Acessibilidade</h2>
+            </div>
+            <button id="close-panel" class="close-panel" aria-label="Fechar painel">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="panel-content">
+            <!-- Seção: Tamanho da Fonte -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-font" aria-hidden="true"></i>
+                    Tamanho da Fonte
+                </h3>
+                <div class="font-controls">
+                    <button id="decrease-font" class="accessibility-btn" aria-label="Diminuir fonte">
+                        <i class="fas fa-minus"></i><span>A-</span>
+                    </button>
+                    <div class="font-display" id="current-font-size">100%</div>
+                    <button id="increase-font" class="accessibility-btn" aria-label="Aumentar fonte">
+                        <i class="fas fa-plus"></i><span>A+</span>
+                    </button>
+                    <button id="reset-font" class="accessibility-btn reset-btn">
+                        <i class="fas fa-undo"></i><span>Padrão</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Seção: Contraste -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-adjust"></i>
+                    Contraste
+                </h3>
+                <button id="toggle-contrast" class="accessibility-btn contrast-btn" aria-pressed="false">
+                    <i class="fas fa-circle"></i><span>Alto Contraste</span>
+                </button>
+            </section>
+
+            <!-- Seção: Modo de Visão -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-eye"></i>
+                    Modo de Visão
+                </h3>
+                <div class="vision-buttons">
+                    <button id="colorblind-mode" class="accessibility-btn vision-btn" aria-pressed="false">
+                        <i class="fas fa-eye"></i><span>Visão Normal</span>
+                    </button>
+                    <button id="reduced-motion" class="accessibility-btn vision-btn" aria-pressed="false">
+                        <i class="fas fa-running"></i><span>Reduzir Animações</span>
+                    </button>
+                </div>
+                <div class="vision-info" style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-light);">
+                    <small>Clique para alternar entre modos: Normal → Deuteranopia → Protanopia → Tritanopia →
+                        Acromatopsia</small>
+                </div>
+            </section>
+
+            <!-- Seção: Leitura -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-book-reader"></i>
+                    Leitura
+                </h3>
+                <button id="highlight-links" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-link"></i><span>Destacar Links</span>
+                </button>
+            </section>
+
+            <!-- Seção: Navegação -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-mouse-pointer"></i>
+                    Navegação
+                </h3>
+                <button id="focus-helper" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-crosshairs"></i><span>Foco Aumentado</span>
+                </button>
+            </section>
+
+            <!-- Seção: Ajuda -->
+            <section class="accessibility-section">
+                <h3 class="section-title">
+                    <i class="fas fa-life-ring"></i>
+                    Ajuda
+                </h3>
+                <button id="keyboard-shortcuts" class="accessibility-btn">
+                    <i class="fas fa-keyboard"></i><span>Atalhos</span>
+                </button>
+                <button id="reset-all" class="accessibility-btn reset-all-btn">
+                    <i class="fas fa-redo"></i><span>Restaurar Padrões</span>
+                </button>
+            </section>
+        </div>
+
+        <div class="panel-footer">
+            <div class="status-indicator">
+                <i class="fas fa-check-circle"></i>
+                <span id="status-message">Configurações aplicadas</span>
+            </div>
+            <div class="panel-info">
+                <small>Configurações salvas automaticamente</small>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Overlay do Painel -->
+    <div id="panel-overlay" class="panel-overlay" aria-hidden="true"></div>
+
+    <!-- Modal de Atalhos -->
+    <div id="shortcuts-modal" class="accessibility-modal" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Atalhos de Teclado</h3>
+                <button id="close-shortcuts" class="close-modal" aria-label="Fechar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="shortcuts-list">
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>A</kbd> <span>Abrir/Fechar painel</span></div>
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>+</kbd> <span>Aumentar fonte</span></div>
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>-</kbd> <span>Diminuir fonte</span></div>
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>C</kbd> <span>Alto contraste</span></div>
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>D</kbd> <span>Modo daltônico</span></div>
+                    <div class="shortcut-item"><kbd>Alt</kbd> + <kbd>R</kbd> <span>Reduzir animações</span></div>
+                    <div class="shortcut-item"><kbd>Tab</kbd> <span>Navegar entre elementos</span></div>
+                    <div class="shortcut-item"><kbd>Esc</kbd> <span>Fechar painéis</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
